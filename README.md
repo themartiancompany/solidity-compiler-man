@@ -24,9 +24,9 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# LibEVM manual
+# EVM Deployer manual
 
-The [EVM Wallet](
+The [EVM Deployer](
   https://github.com/themartiancompany/evm-wallet)
 manuals.
 
