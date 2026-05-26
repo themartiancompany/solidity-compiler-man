@@ -24,10 +24,10 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# EVM Deployer manual
+# Solidity Compiler manual
 
-The [EVM Deployer](
-  https://github.com/themartiancompany/evm-wallet)
+The [Solidity Compiler](
+  https://github.com/themartiancompany/solidity-compiler)
 manuals.
 
 ## Installation
@@ -55,14 +55,14 @@ To install it from there just type
 
 ```bash
 ur \
-  evm-wallet
+  solidity-compiler
 ```
 
 A censorable HTTP Github mirror of the recipe published there,
 containing a full list of the software dependencies needed to run the
 tools is hosted on
-[evm-wallet-ur](
-  https://github.com/themartiancompany/libevm-ur).
+[solidity-compiler-ur](
+  https://github.com/themartiancompany/solidity-compiler-ur).
 Be aware the mirror could go offline any time as Github and more
 in general all HTTP resources are inherently unstable and censorable.
 
@@ -72,7 +72,7 @@ can be installed with
 ```bash
 npm \
   install \
-    evm-wallet.js
+    solidity-compiler
 ```
 
 ## License
