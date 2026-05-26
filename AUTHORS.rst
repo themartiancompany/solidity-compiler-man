@@ -28,7 +28,7 @@
 
 
 =================================
-EVM Wallet manuals authors
+Solidity Compiler manuals authors
 =================================
 
 * Pellegrino Prevete
